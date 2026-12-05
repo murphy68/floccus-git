@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :1679: for Floccus bookmark sync browser extension -->
+<!--- highestId :1680: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>Bookmarks Menu</title>
@@ -126,6 +126,9 @@
     </bookmark>
     <bookmark href="https://www.odoo.com/documentation/19.0/applications.html" id="1573">
       <title>User Docs — Odoo 19.0 documentation</title>
+    </bookmark>
+    <bookmark href="about:privatebrowsing" id="1680">
+      <title>Neuer privater Tab</title>
     </bookmark>
     <folder id="77">
       <title>UDO Echt</title>
