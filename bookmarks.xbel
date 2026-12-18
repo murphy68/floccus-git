@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :1681: for Floccus bookmark sync browser extension -->
+<!--- highestId :1682: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>Bookmarks Menu</title>
@@ -688,6 +688,9 @@
         <title>Stadthaus Waltendorf</title>
       </bookmark>
     </folder>
+    <bookmark href="https://i6yveuicdlzekjwt1637yavhinxtfmlz.ui.nabu.casa/auth/authorize?response_type=code&amp;redirect_uri=https%3A%2F%2Fi6yveuicdlzekjwt1637yavhinxtfmlz.ui.nabu.casa%2Fconfig%2Fdashboard%3Fauth_callback%3D1&amp;client_id=https%3A%2F%2Fi6yveuicdlzekjwt1637yavhinxtfmlz.ui.nabu.casa%2F&amp;state=eyJoYXNzVXJsIjoiaHR0cHM6Ly9pNnl2ZXVpY2RsemVrand0MTYzN3lhdmhpbnh0Zm1sei51aS5uYWJ1LmNhc2EiLCJjbGllbnRJZCI6Imh0dHBzOi8vaTZ5dmV1aWNkbHpla2p3dDE2Mzd5YXZoaW54dGZtbHoudWkubmFidS5jYXNhLyIsIm5vbmNlIjoiaDdjOFpld3hTaU5TaGI1Sk9DLXdxcGdPTDlfeXpSVzNvMXJud2hpUUN2NCJ9&amp;code_challenge=N-5_QNW7UFZL19f17D6P2LX3EhglJvebR2ZqJyS79Rw&amp;code_challenge_method=S256" id="1682">
+      <title>Home Assistant</title>
+    </bookmark>
     <bookmark href="https://app.traderepublic.com/login" id="1580">
       <title>Trade Republic</title>
     </bookmark>
